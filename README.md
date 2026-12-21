@@ -1,5 +1,5 @@
 # Nexus
-BARC CSE and UPSC practice for three study partners. Sangami and Vasuki have both tracks; Priya has BARC only.
+BARC CSE and UPSC practice for three study partners. Panda and Shih Tzu have both tracks; Bat has BARC only.
 
 ## Hosting
 GitHub Pages: Settings → Pages → Deploy from a branch → main, / (root).
