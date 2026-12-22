@@ -98,7 +98,7 @@ function renderCloudLogin(){
 }
 async function cloudAuth(signup){
  const email=$('authEmail').value,password=$('authPass').value;
- const res=signup?await cloud.auth.signUp({email,password}):await cloud.auth.signInWithPassword({email,password});
+ const res=signup?await cloud.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname}}):await cloud.auth.signInWithPassword({email,password});
  $('authMessage').textContent=res.error?res.error.message:signup?'Account created. Confirm your email if required, then sign in.':'Signed in.';
  if(!res.error&&!signup)initCloud()
 }
